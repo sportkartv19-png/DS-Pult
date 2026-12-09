@@ -1,0 +1,8 @@
+[{
+  "modid": "dspult",
+  "name": "DS Pult",
+  "description": "Station duty officer console: frequency transmitters, receivers and a station monitor.",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "authorList": []
+}]

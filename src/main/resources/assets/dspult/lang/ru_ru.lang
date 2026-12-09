@@ -1,0 +1,17 @@
+itemGroup.dspult=Пульт ДСП
+tile.dspult.transmitter.name=Передатчик частот
+tile.dspult.receiver.name=Приёмник частот
+tile.dspult.monitor.name=Монитор дежурного по станции
+
+gui.dspult.transmitter.title=ПЕРЕДАТЧИК ЧАСТОТ
+gui.dspult.transmitter.short=ПЕРЕДАТЧИК
+gui.dspult.receiver.title=ПРИЁМНИК ЧАСТОТ
+gui.dspult.monitor.title=ПУЛЬТ ДЕЖУРНОГО ПО СТАНЦИИ
+gui.dspult.frequency=ЧАСТОТА
+gui.dspult.transmit.on=ПЕРЕДАЧА: ВКЛ
+gui.dspult.transmit.off=ПЕРЕДАЧА: ВЫКЛ
+gui.dspult.signal.present=Сигнал принят
+gui.dspult.signal.absent=Нет сигнала
+gui.dspult.scheme=СХЕМА СТАНЦИИ
+gui.dspult.scheme.empty=Схема пока не построена
+gui.dspult.scheme.hint=Карта путей появится на следующем этапе

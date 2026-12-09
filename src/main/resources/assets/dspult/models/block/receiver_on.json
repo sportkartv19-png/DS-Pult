@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "top": "dspult:blocks/receiver_top_on",
+    "bottom": "dspult:blocks/machine_bottom",
+    "side": "dspult:blocks/receiver_side_on"
+  }
+}

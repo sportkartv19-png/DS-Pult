@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "active=false,facing=north": { "model": "dspult:monitor" },
+    "active=false,facing=east":  { "model": "dspult:monitor", "y": 90 },
+    "active=false,facing=south": { "model": "dspult:monitor", "y": 180 },
+    "active=false,facing=west":  { "model": "dspult:monitor", "y": 270 },
+    "active=true,facing=north":  { "model": "dspult:monitor_on" },
+    "active=true,facing=east":   { "model": "dspult:monitor_on", "y": 90 },
+    "active=true,facing=south":  { "model": "dspult:monitor_on", "y": 180 },
+    "active=true,facing=west":   { "model": "dspult:monitor_on", "y": 270 }
+  }
+}

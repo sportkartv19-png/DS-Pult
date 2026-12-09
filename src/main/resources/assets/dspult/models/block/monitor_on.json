@@ -1,0 +1,42 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "particle": "dspult:blocks/monitor_body",
+    "body": "dspult:blocks/monitor_body",
+    "stand": "dspult:blocks/monitor_stand",
+    "screen": "dspult:blocks/monitor_screen_on"
+  },
+  "elements": [
+    {
+      "from": [3, 0, 3], "to": [13, 1, 13],
+      "faces": {
+        "down":  { "texture": "#stand", "cullface": "down" },
+        "up":    { "texture": "#stand" },
+        "north": { "texture": "#stand" },
+        "south": { "texture": "#stand" },
+        "east":  { "texture": "#stand" },
+        "west":  { "texture": "#stand" }
+      }
+    },
+    {
+      "from": [7, 1, 7], "to": [9, 5, 9],
+      "faces": {
+        "north": { "texture": "#stand" },
+        "south": { "texture": "#stand" },
+        "east":  { "texture": "#stand" },
+        "west":  { "texture": "#stand" }
+      }
+    },
+    {
+      "from": [1, 5, 5], "to": [15, 15, 9],
+      "faces": {
+        "down":  { "texture": "#body" },
+        "up":    { "texture": "#body" },
+        "north": { "texture": "#screen", "uv": [0, 0, 16, 16] },
+        "south": { "texture": "#body" },
+        "east":  { "texture": "#body" },
+        "west":  { "texture": "#body" }
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+itemGroup.dspult=DS Pult
+tile.dspult.transmitter.name=Frequency Transmitter
+tile.dspult.receiver.name=Frequency Receiver
+tile.dspult.monitor.name=Station Duty Officer Monitor
+
+gui.dspult.transmitter.title=FREQUENCY TRANSMITTER
+gui.dspult.transmitter.short=TRANSMITTER
+gui.dspult.receiver.title=FREQUENCY RECEIVER
+gui.dspult.monitor.title=STATION DUTY OFFICER CONSOLE
+gui.dspult.frequency=FREQUENCY
+gui.dspult.transmit.on=TRANSMIT: ON
+gui.dspult.transmit.off=TRANSMIT: OFF
+gui.dspult.signal.present=Signal received
+gui.dspult.signal.absent=No signal
+gui.dspult.scheme=STATION SCHEME
+gui.dspult.scheme.empty=Scheme not built yet
+gui.dspult.scheme.hint=Track map arrives in the next stage

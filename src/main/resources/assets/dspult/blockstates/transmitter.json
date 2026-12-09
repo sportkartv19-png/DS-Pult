@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "active=false": { "model": "dspult:transmitter" },
+    "active=true":  { "model": "dspult:transmitter_on" }
+  }
+}

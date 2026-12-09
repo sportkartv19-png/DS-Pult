@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "active=false": { "model": "dspult:receiver" },
+    "active=true":  { "model": "dspult:receiver_on" }
+  }
+}
