@@ -29,9 +29,9 @@ public class DsPultMod {
     public static final CreativeTabs TAB = new CreativeTabs("dspult") {
         @Override
         @SideOnly(Side.CLIENT)
-        public ItemStack getTabIconItem() {
-            return new ItemStack(ModBlocks.MONITOR);
-        }
+        public ItemStack createIcon() {
+    return new ItemStack(ModBlocks.MONITOR);
+}
     };
 
     @Mod.EventHandler
