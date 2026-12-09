@@ -1,4 +1,4 @@
-[09.12.2026 23:37] 𝕻𝖊𝖗𝖒𝖀𝖗𝖇𝖆𝖓🚇: package ru.dspult.block;
+package ru.dspult.block;
 
 import net.minecraft.block.Block;
 import net.minecraft.block.state.BlockFaceShape;
