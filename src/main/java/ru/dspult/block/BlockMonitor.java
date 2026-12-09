@@ -1,4 +1,4 @@
-package ru.dspult.block;
+[09.12.2026 23:37] 𝕻𝖊𝖗𝖒𝖀𝖗𝖇𝖆𝖓🚇: package ru.dspult.block;
 
 import net.minecraft.block.Block;
 import net.minecraft.block.state.BlockFaceShape;
@@ -26,19 +26,26 @@ import ru.dspult.util.GuiHandler;
 
 import javax.annotation.Nullable;
 
-/** Монитор дежурного по станции с подставкой. Экран смотрит в сторону facing. */
 public class BlockMonitor extends Block {
+
     public static final PropertyDirection FACING = BlockHorizontal.FACING;
-    private static final AxisAlignedBB BOX = new AxisAlignedBB(0.0625D, 0.0D, 0.0625D, 0.9375D, 0.9375D, 0.9375D);
+
+    private static final AxisAlignedBB BOX = new AxisAlignedBB(
+            0.0625D, 0.0D, 0.0625D,
+            0.9375D, 0.9375D, 0.9375D
+    );
 
     public BlockMonitor() {
         super(Material.IRON);
+
         setRegistryName(DsPultMod.MODID, "monitor");
-        setUnlocalizedName(DsPultMod.MODID + ".monitor");
+        setTranslationKey(DsPultMod.MODID + ".monitor");
+
         setHardness(2.0F);
         setResistance(8.0F);
         setSoundType(SoundType.METAL);
         setCreativeTab(DsPultMod.TAB);
+
         setDefaultState(blockState.getBaseState()
                 .withProperty(FACING, EnumFacing.NORTH)
                 .withProperty(DsProps.ACTIVE, false));
@@ -52,18 +59,22 @@ public class BlockMonitor extends Block {
     @Override
     public IBlockState getStateFromMeta(int meta) {
         return getDefaultState()
-                .withProperty(FACING, EnumFacing.getHorizontal(meta & 3))
+                .withProperty(FACING, EnumFacing.byHorizontalIndex(meta & 3))
                 .withProperty(DsProps.ACTIVE, (meta & 4) != 0);
     }
 
     @Override
     public int getMetaFromState(IBlockState state) {
-        return state.getValue(FACING).getHorizontalIndex() | (state.getValue(DsProps.ACTIVE) ? 4 : 0);
+        return state.getValue(FACING).getHorizontalIndex()
+                | (state.getValue(DsProps.ACTIVE) ? 4 : 0);
     }
 
     @Override
-    public IBlockState getStateForPlacement(World world, BlockPos pos, EnumFacing facing, float hitX, float hitY,
-                                            float hitZ, int meta, EntityLivingBase placer, EnumHand hand) {
+    public IBlockState getStateForPlacement(
+            World world, BlockPos pos, EnumFacing facing,
+            float hitX, float hitY, float hitZ,
+            int meta, EntityLivingBase placer, EnumHand hand) {
+
         return getDefaultState()
                 .withProperty(FACING, placer.getHorizontalFacing().getOpposite())
                 .withProperty(DsProps.ACTIVE, false);
@@ -90,12 +101,15 @@ public class BlockMonitor extends Block {
     }
 
     @Override
-    public AxisAlignedBB getBoundingBox(IBlockState state, IBlockAccess source, BlockPos pos) {
+    public AxisAlignedBB getBoundingBox(
+            IBlockState state, IBlockAccess source, BlockPos pos) {
         return BOX;
     }
 
     @Override
-    public BlockFaceShape getBlockFaceShape(IBlockAccess world, IBlockState state, BlockPos pos, EnumFacing face) {
+    public BlockFaceShape getBlockFaceShape(
+            IBlockAccess world, IBlockState state,
+            BlockPos pos, EnumFacing face) {
         return BlockFaceShape.UNDEFINED;
     }
 
@@ -111,11 +125,19 @@ public class BlockMonitor extends Block {
     }
 
     @Override
-    public boolean onBlockActivated(World world, BlockPos pos, IBlockState state, EntityPlayer player,
-                                    EnumHand hand, EnumFacing facing, float hitX, float hitY, float hitZ) {
-        if (!world.isRemote) {
-            player.openGui(DsPultMod.instance, GuiHandler.MONITOR, world, pos.getX(), pos.getY(), pos.getZ());
+    public boolean onBlockActivated(
+            World world, BlockPos pos, IBlockState state,
+            EntityPlayer player, EnumHand hand,
+            EnumFacing facing, float hitX, float hitY, float hitZ) {
+[09.12.2026 23:37] 𝕻𝖊𝖗𝖒𝖀𝖗𝖇𝖆𝖓🚇: if (!world.isRemote) {
+            player.openGui(
+                    DsPultMod.instance,
+                    GuiHandler.MONITOR,
+                    world,
+                    pos.getX(), pos.getY(), pos.getZ()
+            );
         }
+
         return true;
     }
 }
