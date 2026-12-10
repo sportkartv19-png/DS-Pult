@@ -23,7 +23,7 @@ public class BlockReceiver extends Block {
     public BlockReceiver() {
         super(Material.IRON);
         setRegistryName(DsPultMod.MODID, "receiver");
-        setUnlocalizedName(DsPultMod.MODID + ".receiver");
+        setTranslationKey(DsPultMod.MODID + ".receiver");
         setHardness(3.0F);
         setResistance(10.0F);
         setSoundType(SoundType.METAL);
