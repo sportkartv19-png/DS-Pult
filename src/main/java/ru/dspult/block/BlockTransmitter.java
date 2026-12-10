@@ -22,7 +22,7 @@ public class BlockTransmitter extends Block {
     public BlockTransmitter() {
         super(Material.IRON);
         setRegistryName(DsPultMod.MODID, "transmitter");
-        setUnlocalizedName(DsPultMod.MODID + ".transmitter");
+        setTranslationKey(DsPultMod.MODID + ".transmitter");
         setHardness(3.0F);
         setResistance(10.0F);
         setSoundType(SoundType.METAL);
