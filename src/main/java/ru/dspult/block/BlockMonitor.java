@@ -129,7 +129,7 @@ public class BlockMonitor extends Block {
             World world, BlockPos pos, IBlockState state,
             EntityPlayer player, EnumHand hand,
             EnumFacing facing, float hitX, float hitY, float hitZ) {
-[09.12.2026 23:37] 𝕻𝖊𝖗𝖒𝖀𝖗𝖇𝖆𝖓🚇: if (!world.isRemote) {
+if (!world.isRemote) {
             player.openGui(
                     DsPultMod.instance,
                     GuiHandler.MONITOR,
